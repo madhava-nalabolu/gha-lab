@@ -7,6 +7,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class GhaLabApplication {
 
 	//	comment is added
+	//	new comment is added
 	public static void main(String[] args) {
 		SpringApplication.run(GhaLabApplication.class, args);
 	}
